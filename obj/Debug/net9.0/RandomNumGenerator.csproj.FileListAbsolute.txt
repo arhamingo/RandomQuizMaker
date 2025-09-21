@@ -1,0 +1,14 @@
+C:\Users\hammer\Development\RandomNumGenerator\bin\Debug\net9.0\RandomNumGenerator.exe
+C:\Users\hammer\Development\RandomNumGenerator\bin\Debug\net9.0\RandomNumGenerator.deps.json
+C:\Users\hammer\Development\RandomNumGenerator\bin\Debug\net9.0\RandomNumGenerator.runtimeconfig.json
+C:\Users\hammer\Development\RandomNumGenerator\bin\Debug\net9.0\RandomNumGenerator.dll
+C:\Users\hammer\Development\RandomNumGenerator\bin\Debug\net9.0\RandomNumGenerator.pdb
+C:\Users\hammer\Development\RandomNumGenerator\obj\Debug\net9.0\RandomNumGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hammer\Development\RandomNumGenerator\obj\Debug\net9.0\RandomNumGenerator.AssemblyInfoInputs.cache
+C:\Users\hammer\Development\RandomNumGenerator\obj\Debug\net9.0\RandomNumGenerator.AssemblyInfo.cs
+C:\Users\hammer\Development\RandomNumGenerator\obj\Debug\net9.0\RandomNumGenerator.csproj.CoreCompileInputs.cache
+C:\Users\hammer\Development\RandomNumGenerator\obj\Debug\net9.0\RandomNumGenerator.dll
+C:\Users\hammer\Development\RandomNumGenerator\obj\Debug\net9.0\refint\RandomNumGenerator.dll
+C:\Users\hammer\Development\RandomNumGenerator\obj\Debug\net9.0\RandomNumGenerator.pdb
+C:\Users\hammer\Development\RandomNumGenerator\obj\Debug\net9.0\RandomNumGenerator.genruntimeconfig.cache
+C:\Users\hammer\Development\RandomNumGenerator\obj\Debug\net9.0\ref\RandomNumGenerator.dll
